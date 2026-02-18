@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./venv/bin/python:*)",
+      "Bash(source:*)",
+      "Bash(python initialize_prompts.py:*)",
+      "Bash(python run_agent.py:*)",
+      "Bash(python run_evaluation.py:*)"
+    ]
+  }
+}

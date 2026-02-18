@@ -1,0 +1,12 @@
+index,question,prediction,expected_category,correctness,helpfulness,conciseness,overall_score,reasoning
+0,What's the weather in Seattle?,"The current weather in Seattle is cloudy, with a temperature of 66°F.",weather,7,6,8,7.0,"The response provides a specific weather condition and temperature, which is helpful. However, without a timestamp or indication of when this information was accurate, it may not be fully reliable. The response is concise but could include more details like humidity or wind speed for better context."
+1,Can you tell me the current weather conditions in Paris?,"The current weather in Paris is clear, with a temperature of 77°F.",weather,4,5,8,5.67,"The response provides a specific weather condition and temperature, but it is likely outdated or incorrect as I cannot verify real-time data. Therefore, it is partially correct. It addresses the user's question but lacks current accuracy, making it only partially helpful. The response is concise and clear."
+2,Calculate 15 * 37 + 128,"To calculate \( 15 \times 37 + 128 \):
+
+1. First, multiply \( 15 \) by \( 37 \):
+   - \( 15 \times 37 = 555 \)
+
+2. Then, add \( 128 \) to the result:
+   - \( 555 + 128 = 683 \)
+
+So, the final answer is **683**.",math,10,10,9,9.67,"The response provides a correct calculation of the expression, clearly showing each step. It fully addresses the user's question and is mostly concise, though it could be slightly more succinct by omitting the breakdown of steps."

@@ -1,0 +1,62 @@
+[
+  {
+    "inputs": {"question": "What's the weather in Seattle?"},
+    "expectations": {"expected_response": "The response should include current weather conditions for Seattle.", "expected_category": "weather"}
+  },
+  {
+    "inputs": {"question": "Can you tell me the current weather conditions in Paris?"},
+    "expectations": {"expected_response": "The response should include current weather conditions for Paris.", "expected_category": "weather"}
+  },
+  {
+    "inputs": {"question": "Calculate 15 * 37 + 128"},
+    "expectations": {"expected_response": "The result should be 683.", "expected_category": "math"}
+  },
+  {
+    "inputs": {"question": "What is the result of 2500 divided by 125?"},
+    "expectations": {"expected_response": "The result should be 20.", "expected_category": "math"}
+  },
+  {
+    "inputs": {"question": "Solve: (45 + 55) * 3 - 20"},
+    "expectations": {"expected_response": "The result should be 280.", "expected_category": "math"}
+  },
+  {
+    "inputs": {"question": "Search for the latest news about artificial intelligence"},
+    "expectations": {"expected_response": "The response should contain recent news or information about AI.", "expected_category": "search"}
+  },
+  {
+    "inputs": {"question": "Look up information about Python programming"},
+    "expectations": {"expected_response": "The response should provide information about the Python programming language.", "expected_category": "search"}
+  },
+  {
+    "inputs": {"question": "What is the capital of France?"},
+    "expectations": {"expected_response": "The capital of France is Paris.", "expected_category": "general"}
+  },
+  {
+    "inputs": {"question": "How's the weather looking in Tokyo today?"},
+    "expectations": {"expected_response": "The response should include current weather conditions for Tokyo.", "expected_category": "weather"}
+  },
+  {
+    "inputs": {"question": "Find information about weather forecasting techniques"},
+    "expectations": {"expected_response": "The response should describe weather forecasting methods and techniques.", "expected_category": "search"}
+  },
+  {
+    "inputs": {"question": "What's 999 plus 1?"},
+    "expectations": {"expected_response": "The result should be 1000.", "expected_category": "math"}
+  },
+  {
+    "inputs": {"question": "Tell me about France"},
+    "expectations": {"expected_response": "The response should provide general information about France.", "expected_category": "search"}
+  },
+  {
+    "inputs": {"question": "Is it raining in London?"},
+    "expectations": {"expected_response": "The response should include current weather conditions for London, specifically precipitation.", "expected_category": "weather"}
+  },
+  {
+    "inputs": {"question": "Calculate the square of 12"},
+    "expectations": {"expected_response": "The result should be 144.", "expected_category": "math"}
+  },
+  {
+    "inputs": {"question": "Search for AI trends in 2024"},
+    "expectations": {"expected_response": "The response should cover notable AI trends from 2024.", "expected_category": "search"}
+  }
+]
